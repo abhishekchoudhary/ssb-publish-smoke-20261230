@@ -6,7 +6,7 @@ The published HTML contains the reading text. Alternatives for interactive pages
 
 ## Reading and discovery
 
-- [SSB reading manifest](https://abhishekchoudhary.github.io/ssb-publish-smoke-20261230/reading.json): Canonical URLs, sections, metadata and media descriptions.
-- [Browse published content](https://abhishekchoudhary.github.io/ssb-publish-smoke-20261230/search/): Static, paginated index.
-- [Gallery](https://abhishekchoudhary.github.io/ssb-publish-smoke-20261230/gallery/): Published media and transcripts.
-- [RSS](https://abhishekchoudhary.github.io/ssb-publish-smoke-20261230/rss.xml): Post summaries.
+- [SSB reading manifest](https://abhishekchoudhary.com/ssb-publish-smoke-20261230/reading.json): Canonical URLs, sections, metadata and media descriptions.
+- [Browse published content](https://abhishekchoudhary.com/ssb-publish-smoke-20261230/search/): Static, paginated index.
+- [Gallery](https://abhishekchoudhary.com/ssb-publish-smoke-20261230/gallery/): Published media and transcripts.
+- [RSS](https://abhishekchoudhary.com/ssb-publish-smoke-20261230/rss.xml): Post summaries.
