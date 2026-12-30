@@ -10,3 +10,7 @@ The published HTML contains the reading text. Alternatives for interactive pages
 - [Browse published content](https://abhishekchoudhary.com/ssb-publish-smoke-20261230/search/): Static, paginated index.
 - [Gallery](https://abhishekchoudhary.com/ssb-publish-smoke-20261230/gallery/): Published media and transcripts.
 - [RSS](https://abhishekchoudhary.com/ssb-publish-smoke-20261230/rss.xml): Post summaries.
+
+## Pages and posts
+
+- [First live publish](https://abhishekchoudhary.com/ssb-publish-smoke-20261230/blog/first-live-publish/): A live check of browser publishing.
