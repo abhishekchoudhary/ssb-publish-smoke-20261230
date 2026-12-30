@@ -1,0 +1,1 @@
+{"format":"ssb-installation","version":1,"release":{"engineVersion":"1.0.0-dev.0","dataVersion":4,"workspaceVersion":5,"readsData":[1,2,3,4],"readsWorkspace":[1,2,3,4,5]},"files":[{"path":".ssb/runtime.json","sha256":"3dc4bc49d59315505c50cc8ec30052d37783b49acd8ae66b45580c49bbc24390"}]}
