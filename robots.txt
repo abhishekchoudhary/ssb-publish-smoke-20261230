@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abhishekchoudhary.github.io/ssb-publish-smoke-20261230/sitemap.xml

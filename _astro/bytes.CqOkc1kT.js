@@ -1,0 +1,1 @@
+function e(e){return e.buffer instanceof ArrayBuffer?new Uint8Array(e.buffer,e.byteOffset,e.byteLength):new Uint8Array(e)}export{e as t};

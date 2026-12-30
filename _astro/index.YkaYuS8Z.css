@@ -1,0 +1,1 @@
+#setup:not(:target):not(:has(:target)),body:has(#setup:target,#setup :target)>#owner{display:none}#owner{max-width:32rem}

@@ -1,0 +1,1 @@
+function e(e){let t=e.toLocaleLowerCase();return/[^\x00-\x7f]/.test(t)?t.normalize(`NFKD`).replace(/(\p{Script=Latin})\p{M}+/gu,`$1`).normalize(`NFC`):t}export{e as t};

@@ -1,0 +1,1 @@
+function e(e,t){return t?t.querySelector(`#${e}`):document.getElementById(e)}function t(t,n){let r=e(t,n);if(!r)throw Error(`Missing editor control #${t}.`);return r}var n=e=>t(e),r=e=>n(e).value,i=(e,t)=>{n(e).value=t};export{r as a,i,n,e as r,t};

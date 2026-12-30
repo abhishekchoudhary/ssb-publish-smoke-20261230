@@ -1,0 +1,1 @@
+function e(e){let t=new Set,n=new Set,r=new Set,i=!1,a=!1;for(let o of e){t.add(o.kind),o.tags.length||(i=!0);for(let e of o.tags)n.add(e);o.date?r.add(o.date.slice(0,7)):a=!0}let o=new Set(Array.from(r,e=>e.slice(0,4)));return{kinds:t.size>1?[`posts`,`pages`]:[],tags:n.size>1||i?[...n].sort():[],dates:r.size>1||a?[...o.size>1?o:r].sort().reverse():[]}}export{e as t};

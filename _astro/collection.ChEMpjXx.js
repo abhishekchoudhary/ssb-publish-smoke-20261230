@@ -1,0 +1,1 @@
+import{n as e}from"./collection.DwByLrnb.js";export{e as readCollection};

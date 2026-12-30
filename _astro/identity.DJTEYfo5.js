@@ -1,0 +1,1 @@
+var e=e=>`${e.owner}/${e.repository}@${e.branch}:${e.base}`,t=e=>`ssb-workspace:${e}`,n=e=>`ssb-local-work:${e}`;export{n,e as r,t};
