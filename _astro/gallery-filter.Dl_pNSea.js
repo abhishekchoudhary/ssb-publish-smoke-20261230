@@ -1,0 +1,1 @@
+function e(e){return e===`image`?`images`:`videos`}function t(e,t){let n=e===`images`||e===`videos`?e:`all`;return(e,r)=>(n===`all`||n===e)&&(!t.length||t.some(e=>r.includes(e)))}export{t as n,e as t};

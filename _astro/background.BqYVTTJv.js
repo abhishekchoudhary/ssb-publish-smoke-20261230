@@ -1,0 +1,1 @@
+import{t as e}from"./background.Cxh8fBjC.js";export{e as setupBackground};

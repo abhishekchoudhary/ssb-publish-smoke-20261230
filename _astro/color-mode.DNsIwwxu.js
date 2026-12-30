@@ -1,0 +1,1 @@
+var e=[`light`,`dark`];function t(e){return e===`light`||e===`dark`?e:void 0}export{e as n,t};

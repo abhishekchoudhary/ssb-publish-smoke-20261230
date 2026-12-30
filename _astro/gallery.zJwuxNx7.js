@@ -1,0 +1,1 @@
+import{t as e}from"./gallery.WeJFEU73.js";export{e as setupGallery};

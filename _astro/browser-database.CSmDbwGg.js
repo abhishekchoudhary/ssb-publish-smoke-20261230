@@ -1,0 +1,1 @@
+var e=`ssb-editor`;async function t(e){try{if(indexedDB.databases)return(await indexedDB.databases()).some(t=>t.name===e)}catch{}return!0}export{e as n,t};

@@ -1,0 +1,1 @@
+var e=[`all`,`index`,`posts`,`pages`,`folders`,`settings`,`hosting`,`media`,`files`,`customizations`,`themes`],t=[`current`,`new_page`,`new_post`,`site`];function n(e,n){if(e===void 0)return n?`site`:void 0;let r=t.find(t=>t===e);if(!r)throw Error(`Choose current, new_page, new_post or site.`);return r}export{t as n,e as r,n as t};
