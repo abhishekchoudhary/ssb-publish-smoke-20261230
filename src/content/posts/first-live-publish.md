@@ -8,3 +8,5 @@ date: 2026-12-30
 tags: []
 ---
 A synthetic post published from the SSB browser editor.
+
+A second version reached the same address from the browser editor.
